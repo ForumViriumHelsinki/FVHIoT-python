@@ -4,7 +4,7 @@
 #
 #    pip-compile --extra=starlette --output-file=requirements-starlette.txt --strip-extras
 #
-anyio==4.15.1
+anyio==4.16.0
     # via starlette
 idna==3.20
     # via anyio
