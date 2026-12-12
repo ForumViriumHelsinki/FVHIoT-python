@@ -22,7 +22,7 @@ pyyaml==6.0.4
     # via pre-commit
 ruff==0.17.6
     # via FVHIoT (pyproject.toml)
-virtualenv==21.14.13
+virtualenv==21.17.0
     # via pre-commit
 
 # The following packages are considered to be unsafe in a requirements file:
