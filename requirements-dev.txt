@@ -6,7 +6,7 @@
 #
 cfgv==3.5.0
     # via pre-commit
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 filelock==4.3.0
     # via virtualenv
